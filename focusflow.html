@@ -52,6 +52,7 @@ header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:fl
 header.top::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:env(safe-area-inset-top,0px);background:inherit}
 header.top.scrolled{border-bottom-color:var(--line);box-shadow:0 10px 24px -18px rgba(0,0,0,.6)}
 .iconbtn{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);flex:none}
+#home{color:inherit}
 .brand{display:flex;flex-direction:column;gap:3px;min-width:0;line-height:1}
 .brand small{font:800 10px/1 var(--f-body);letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
 .brand span{font:800 20px/1 var(--f-display);letter-spacing:-.02em;white-space:nowrap}
@@ -306,6 +307,7 @@ input::placeholder{color:var(--muted);opacity:.8}
     <button class="iconbtn" id="burger" aria-label="Open menu" onclick="openDrawer()">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h11M4 17h16"/></svg>
     </button>
+    <a class="iconbtn" id="home" href="https://ds-js1.github.io/dryspace-field-app/?mode=live" aria-label="Field App home"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 11.5h3V21h5.5v-6h3v6H19v-9.5h3z" fill="currentColor"/></svg></a>
     <div class="brand"><small>Dryspace</small><span>Focus<i>Flow</i></span></div>
     <div class="logo"><img src="logo.png" alt="Dryspace Solutions"></div>
     <button class="pill" id="pill" hidden onclick="goActive()"></button>
